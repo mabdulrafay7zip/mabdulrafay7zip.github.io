@@ -8,7 +8,7 @@ Muhammad Abdul Rafay is a BS Artificial Intelligence student at Air University, 
 
 - **Hero** — a flip pad cycles through four roles (Machine Learning Engineer, AI Developer, Data Scientist, Python Developer); a cut-out portrait with an "Open to internships" badge; a live Asia/Karachi clock in the nav.
 - **My Work** — four doors (Machine Learning, AI Applications, Data Science, Web & Games). Opening a door zooms through it into a deck of project cards, each with its result and links.
-- **My Story** — a three-chapter timeline: starting the BS AI degree in September 2025, first real ML work in 2026, and shipping in public in the second year — seven ML projects live on GitHub and a daily contribution streak.
+- **My Story** — a three-chapter timeline: starting the BS AI degree in September 2025, first real ML work in 2026, and shipping in public in the second year — seven projects live on GitHub, improved with regular commits.
 - **Contact** — email, GitHub and LinkedIn; replies within a day.
 - **Theme** — a hanging pull-cord toggle in the hero switches the hero and nav to a light theme (the doors, story and footer stay dark); the choice is remembered.
 - **Privacy** — no tracking, no cookies.
@@ -18,7 +18,7 @@ Muhammad Abdul Rafay is a BS Artificial Intelligence student at Air University, 
 | Project | Door | Result |
 |---|---|---|
 | [Sign Language Recognition](https://github.com/mabdulrafay7zip/Sign-Language-Recognition) | Machine Learning | 83.7% test accuracy (SVM) |
-| [Handwritten Character Recognition](https://github.com/mabdulrafay7zip/HandwrittenCharacterRecognition) | Machine Learning | 97.5% accuracy |
+| [Handwritten Character Recognition](https://github.com/mabdulrafay7zip/HandwrittenCharacterRecognition) | Machine Learning | 97.5% test accuracy (SVM, handwritten digits) |
 | [Netflix Recommender](https://github.com/mabdulrafay7zip/Netflix_ML_Projects) | AI Applications | 91.9% content-type accuracy (Random Forest); [live demo](https://mabdulrafay7zip.github.io/Netflix-Recommender-Live-Demo/) |
 | [StudyMate-AI](https://github.com/mabdulrafay7zip/StudyMate-AI) | AI Applications | Answers from your own notes (RAG) |
 | [Credit Scoring Model](https://github.com/mabdulrafay7zip/CreditScoringModel) | Data Science | F1 0.83, accuracy 0.75 |

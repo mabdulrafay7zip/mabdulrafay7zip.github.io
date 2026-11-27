@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Muhammad Abdul Rafay — Machine Learning Engineer</title>
 <meta name="description" content="Muhammad Abdul Rafay — BS Artificial Intelligence student at Air University, Islamabad. Machine learning, AI applications, data science and web projects with real, measured results. Open to internships, remote-first, worldwide.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%2323231f%27/%3E%3Ctext x=%2732%27 y=%2742%27 text-anchor=%27middle%27 font-family=%27Arial,sans-serif%27 font-weight=%27900%27 font-size=%2728%27 fill=%27%23d7ff3e%27%3EAR%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -115,7 +116,7 @@ h1,h2,h3,.disp{font-family:'Archivo',sans-serif}
 @keyframes mq{to{transform:translateX(-50%)}}
 
 /* ---------- doors ---------- */
-.doors-sec{padding:96px 0 8px}
+.doors-sec{padding-top:96px;padding-bottom:8px}
 .doors-head{text-align:center;max-width:720px;margin:0 auto}
 .doors-head h2{font-size:clamp(38px,5.6vw,62px);font-weight:900;line-height:1.05;letter-spacing:-.01em;margin:16px 0 14px}
 .doors-head p{color:var(--muted);font-size:15.5px;line-height:1.7}
@@ -172,8 +173,8 @@ h1,h2,h3,.disp{font-family:'Archivo',sans-serif}
 .deck-nav{display:flex;gap:10px}
 .deck-nav button{width:46px;height:46px;border-radius:50%;border:1px solid rgba(247,242,231,.4);background:transparent;cursor:pointer;font-size:18px;color:var(--cream);transition:background .25s,color .25s,transform .2s}
 .deck-nav button:hover{background:var(--lime);color:var(--ink);transform:translateY(-2px)}
-.deck{position:relative;height:380px;margin-top:22px;perspective:1400px;outline-offset:6px}
-.pcard{position:absolute;top:0;left:50%;width:min(560px,92%);margin-left:calc(min(560px,92%)/-2);height:360px;background:var(--paper);color:#23231f;border-radius:20px;box-shadow:0 26px 50px rgba(0,0,0,.45);padding:30px 30px 24px;display:flex;flex-direction:column;transition:transform .55s var(--ease),opacity .55s var(--ease);overflow:hidden}
+.deck{position:relative;height:440px;margin-top:22px;perspective:1400px;outline-offset:6px}
+.pcard{position:absolute;top:0;left:50%;width:min(560px,92%);margin-left:calc(min(560px,92%)/-2);height:420px;background:var(--paper);color:#23231f;border-radius:20px;box-shadow:0 26px 50px rgba(0,0,0,.45);padding:30px 30px 24px;display:flex;flex-direction:column;transition:transform .55s var(--ease),opacity .55s var(--ease);overflow:hidden}
 .pcard .tag{font:700 10.5px 'Inter';letter-spacing:.22em;text-transform:uppercase;color:var(--muted-d)}
 .pcard h5{font:800 clamp(24px,3.4vw,32px)/1.12 'Archivo';letter-spacing:-.01em;margin:12px 0 10px}
 .pcard .desc{font-size:14.5px;line-height:1.7;color:var(--muted-d)}
@@ -189,7 +190,7 @@ h1,h2,h3,.disp{font-family:'Archivo',sans-serif}
 .deck-count{font:600 12px 'Inter';letter-spacing:.2em;color:var(--muted)}
 
 /* ---------- story ---------- */
-.story{padding:110px 0 8px}
+.story{padding-top:110px;padding-bottom:8px}
 .story-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
 .story-left{position:sticky;top:96px}
 .big-year{font:900 clamp(96px,14vw,168px)/0.95 'Archivo';letter-spacing:-.03em;color:var(--cream);margin:18px 0 10px}
@@ -214,7 +215,7 @@ h1,h2,h3,.disp{font-family:'Archivo',sans-serif}
 .next-btn:hover{background:var(--lime);transform:translateY(-2px)}
 
 /* ---------- contact / footer ---------- */
-.contact{padding:110px 0 0;text-align:center}
+.contact{padding-top:110px;padding-bottom:0;text-align:center}
 .contact h2{font-size:clamp(42px,7vw,76px);font-weight:900;line-height:1.03;letter-spacing:-.01em;margin:16px 0 0}
 .contact h2 .soft{display:block;color:#b9c9a8;font-weight:800}
 .contact .cbody{max-width:600px;margin:22px auto 0;color:var(--muted);font-size:16px;line-height:1.75}
@@ -240,8 +241,8 @@ h1,h2,h3,.disp{font-family:'Archivo',sans-serif}
   .story-grid{grid-template-columns:1fr;gap:36px}
   .story-left{position:static}
   .foot-grid{grid-template-columns:1fr 1fr}
-  .pcard{height:400px}
-  .deck{height:420px}
+  .pcard{height:440px}
+  .deck{height:460px}
 }
 @media(max-width:520px){
   .door-row{gap:14px}
@@ -253,10 +254,11 @@ h1,h2,h3,.disp{font-family:'Archivo',sans-serif}
   .clock-pill .cdate{display:none}
   .topnav-in{gap:14px}
   .topnav-in{flex-wrap:wrap;gap:8px 14px;padding:10px 16px}
-  .navlinks{order:3;flex:1 1 100%;flex-wrap:wrap;overflow-x:visible}
+  .navlinks{order:3;flex:1 1 100%;flex-wrap:nowrap;overflow-x:auto;padding:2px 0 4px;-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}
+  .clock-pill{padding:6px 10px;font-size:11px}
   .clock-pill{margin-left:auto}
-  .pcard{padding:24px 22px 20px;height:430px}
-  .deck{height:450px}
+  .pcard{padding:24px 22px 20px;height:510px}
+  .deck{height:530px}
   .foot-grid{grid-template-columns:1fr}
 }
 @media(prefers-reduced-motion:reduce){
@@ -415,7 +417,7 @@ h1,h2,h3,.disp{font-family:'Archivo',sans-serif}
     <div class="rv" style="--d:.1s">
       <div class="story-entry">
         <h3 id="storyHeading">Shipping in public.</h3>
-        <p id="storyPara">Now in my <b>second year</b>: <b>seven ML projects live</b> on GitHub, a daily contribution streak kept alive, and this portfolio rebuilt to show the work as it deserves to be shown.</p>
+        <p id="storyPara">Now in my <b>second year</b>: <b>seven projects live</b> on GitHub, regular commits to keep improving them, and this portfolio rebuilt to show the work as it deserves to be shown.</p>
       </div>
       <div class="timeline" id="timeline" role="list"></div>
       <button type="button" class="next-btn" id="storyNext" aria-label="Next story entry">&rarr;</button>
@@ -464,7 +466,7 @@ h1,h2,h3,.disp{font-family:'Archivo',sans-serif}
     </div>
     <div class="foot-bottom">
       <span>&copy; 2026 Muhammad Abdul Rafay. Designed and built by Rafay.</span>
-      <span>Privacy &amp; credits: no tracking, no cookies.</span>
+      <span>No tracking, no cookies.</span>
       <button type="button" id="toTop">Back to top &uarr;</button>
     </div>
   </footer>
@@ -531,8 +533,8 @@ h1,h2,h3,.disp{font-family:'Archivo',sans-serif}
           metric: "83.7% test accuracy", metricNote: "SVM · Best of three models",
           gh: "https://github.com/mabdulrafay7zip/Sign-Language-Recognition", demo: null },
         { tag: "Handwriting · SVM", title: "Handwritten Character Recognition",
-          desc: "Reads handwritten characters and classifies them, with careful preprocessing and feature extraction to stay robust across very different handwriting styles.",
-          metric: "97.5% accuracy", metricNote: "Best model result",
+          desc: "Recognises handwritten digits 0–9 from 8×8 pixel images (scikit-learn Digits, 1,797 samples). Compared Logistic Regression, SVM and an MLP neural network on a held-out test set — SVM came out on top.",
+          metric: "97.5% test accuracy", metricNote: "SVM · Best of three models",
           gh: "https://github.com/mabdulrafay7zip/HandwrittenCharacterRecognition", demo: null }
       ]
     },
@@ -594,7 +596,7 @@ h1,h2,h3,.disp{font-family:'Archivo',sans-serif}
   function visualSVG(tag){
     var marks = {
       "Computer Vision · SVM": '<text x="50%" y="58%" text-anchor="middle" font-size="52" font-family="Archivo,sans-serif" font-weight="900" fill="#23231f">A B C</text><text x="50%" y="82%" text-anchor="middle" font-size="11" letter-spacing="3" fill="#6a675c">24 SIGNS · SCANNED</text>',
-      "Handwriting · SVM": '<text x="50%" y="62%" text-anchor="middle" font-size="58" font-family="Archivo,sans-serif" font-weight="900" fill="#23231f">Aa 7 Q</text><text x="50%" y="84%" text-anchor="middle" font-size="11" letter-spacing="3" fill="#6a675c">HANDWRITTEN · READ</text>',
+      "Handwriting · SVM": '<text x="50%" y="62%" text-anchor="middle" font-size="58" font-family="Archivo,sans-serif" font-weight="900" fill="#23231f">0 7 3</text><text x="50%" y="84%" text-anchor="middle" font-size="11" letter-spacing="3" fill="#6a675c">HANDWRITTEN DIGITS · READ</text>',
       "Recommender · TF-IDF": '<rect x="18%" y="30%" width="56%" height="12" fill="#23231f"/><rect x="18%" y="48%" width="40%" height="12" fill="#c9a227"/><rect x="18%" y="66%" width="48%" height="12" fill="#23231f" opacity=".45"/><text x="50%" y="88%" text-anchor="middle" font-size="11" letter-spacing="3" fill="#6a675c">8,790 TITLES RANKED</text>',
       "RAG Study Assistant": '<rect x="30%" y="22%" width="40%" height="52" rx="4" fill="#fffdf6" stroke="#23231f" stroke-width="2"/><line x1="36%" y1="34%" x2="64%" y2="34%" stroke="#23231f" stroke-width="3"/><line x1="36%" y1="46%" x2="64%" y2="46%" stroke="#23231f" stroke-width="3"/><line x1="36%" y1="58%" x2="56%" y2="58%" stroke="#c9a227" stroke-width="3"/><text x="50%" y="90%" text-anchor="middle" font-size="11" letter-spacing="3" fill="#6a675c">ASK YOUR OWN NOTES</text>',
       "Risk Scoring · Random Forest": '<path d="M20 78 A 70 70 0 0 1 180 78" fill="none" stroke="#c9a227" stroke-width="10"/><circle cx="100" cy="78" r="5" fill="#23231f"/><line x1="100" y1="78" x2="138" y2="42" stroke="#23231f" stroke-width="4"/><text x="50%" y="96%" text-anchor="middle" font-size="11" letter-spacing="3" fill="#6a675c">RISK, SCORED</text>',
@@ -663,6 +665,7 @@ h1,h2,h3,.disp{font-family:'Archivo',sans-serif}
       document.getElementById("bigDoorText").innerHTML = d.name.replace(" ", "<br>");
       document.getElementById("bigDoorLeaf").style.backgroundColor = DOOR_COLORS[key];
       renderDeck(key);
+      if (window.__markNav) window.__markNav();
       doorRow.style.display = "none";
       detail.classList.add("show");
       document.getElementById("detailTitle").focus({ preventScroll: true });
@@ -691,6 +694,7 @@ h1,h2,h3,.disp{font-family:'Archivo',sans-serif}
     doorRow.classList.add("row-in");
     setTimeout(function(){ doorRow.classList.remove("row-in"); }, 520);
     currentDoor = null;
+    if (window.__markNav) window.__markNav();
     document.getElementById("doors").scrollIntoView({ behavior: RM ? "auto" : "smooth", block: "start" });
   }
   Array.prototype.forEach.call(document.querySelectorAll("[data-door]"), function(btn){
@@ -718,8 +722,8 @@ h1,h2,h3,.disp{font-family:'Archivo',sans-serif}
       para: "Started the BS Artificial Intelligence degree at <b>Air University, Islamabad</b> in <b>September 2025</b> — and began learning Python properly, from the ground up." },
     { year: "2026", title: "First real ML work", label: "Internships and first projects",
       para: "Completed <b>machine learning internships</b> and published my first ML projects on GitHub — models with real datasets and honest, measured results." },
-    { year: "2026", title: "Shipping in public", label: "Seven projects, daily streak — second year",
-      para: "Now in my <b>second year</b>: <b>seven ML projects live</b> on GitHub, a daily contribution streak kept alive, and this portfolio rebuilt to show the work as it deserves to be shown." }
+    { year: "2026", title: "Shipping in public", label: "Seven projects live — second year",
+      para: "Now in my <b>second year</b>: <b>seven projects live</b> on GitHub, regular commits to keep improving them, and this portfolio rebuilt to show the work as it deserves to be shown." }
   ];
   var si = 2,
       yearEl = document.getElementById("bigYear"),
@@ -772,13 +776,21 @@ h1,h2,h3,.disp{font-family:'Archivo',sans-serif}
   });
 
   /* ---------- active nav link ---------- */
-  var navMap = {};
-  document.querySelectorAll("[data-nav]").forEach(function(el){ navMap[el.getAttribute("data-nav")] = el; });
+  var navEls = Array.prototype.slice.call(document.querySelectorAll("[data-nav]"));
+  var currentSec = "home";
+  function markNav(){
+    navEls.forEach(function(el){
+      var on = el.getAttribute("data-nav") === currentSec;
+      if (on && currentSec === "doors") on = el.getAttribute("data-door-link") === currentDoor;
+      el.classList.toggle("active", on);
+    });
+  }
+  window.__markNav = markNav;
   var secIO = new IntersectionObserver(function(entries){
     entries.forEach(function(en){
       if (!en.isIntersecting) return;
-      var id = en.target.id;
-      Object.keys(navMap).forEach(function(k){ navMap[k].classList.toggle("active", k === id); });
+      currentSec = en.target.id;
+      markNav();
     });
   }, { rootMargin: "-40% 0px -55% 0px" });
   ["home","doors","story","contact"].forEach(function(id){
