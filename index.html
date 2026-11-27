@@ -6,6 +6,40 @@
 <title>Muhammad Abdul Rafay — Machine Learning Engineer</title>
 <meta name="description" content="Muhammad Abdul Rafay — BS Artificial Intelligence student at Air University, Islamabad. Machine learning, AI applications, data science and web projects with real, measured results. Open to internships, remote-first, worldwide.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%2323231f%27/%3E%3Ctext x=%2732%27 y=%2742%27 text-anchor=%27middle%27 font-family=%27Arial,sans-serif%27 font-weight=%27900%27 font-size=%2728%27 fill=%27%23d7ff3e%27%3EAR%3C/text%3E%3C/svg%3E">
+<link rel="canonical" href="https://mabdulrafay7zip.github.io/">
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="Muhammad Abdul Rafay">
+<meta property="og:title" content="Muhammad Abdul Rafay — Portfolio">
+<meta property="og:description" content="Muhammad Abdul Rafay — BS Artificial Intelligence student at Air University, Islamabad. Machine learning, AI applications, data science and web projects with real, measured results.">
+<meta property="og:url" content="https://mabdulrafay7zip.github.io/">
+<meta property="og:image" content="https://mabdulrafay7zip.github.io/avatar-cutout.png">
+<meta property="og:image:alt" content="Portrait of Muhammad Abdul Rafay">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Muhammad Abdul Rafay — Portfolio">
+<meta name="twitter:description" content="Muhammad Abdul Rafay — BS Artificial Intelligence student at Air University, Islamabad. Machine learning, AI applications, data science and web projects with real, measured results.">
+<meta name="twitter:image" content="https://mabdulrafay7zip.github.io/avatar-cutout.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Person",
+ "name": "Muhammad Abdul Rafay",
+ "alternateName": "Abdul Rafay",
+ "url": "https://mabdulrafay7zip.github.io/",
+ "image": "https://mabdulrafay7zip.github.io/avatar-cutout.png",
+ "jobTitle": "BS Artificial Intelligence student",
+ "affiliation": {
+  "@type": "CollegeOrUniversity",
+  "name": "Air University, Islamabad"
+ },
+ "alumniOf": {
+  "@type": "CollegeOrUniversity",
+  "name": "Air University, Islamabad"
+ },
+ "sameAs": [
+  "https://github.com/mabdulrafay7zip"
+ ]
+}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -59,11 +93,13 @@ h1,h2,h3,.disp{font-family:'Archivo',sans-serif}
 .topnav-in{max-width:1220px;margin:0 auto;padding:0 20px;display:flex;align-items:center;gap:14px;min-height:60px}
 .brand{font:800 12.5px 'Archivo';letter-spacing:.12em;text-transform:uppercase;white-space:nowrap}
 .brand em{font-style:normal;color:var(--lime)}
-.navlinks{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;flex:1;padding:6px 0}
+.navlinks{position:relative;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;flex:1;padding:6px 0 8px}
 .navlinks::-webkit-scrollbar{display:none}
 .navlinks a,.navlinks button{white-space:nowrap;background:none;border:0;cursor:pointer;font:600 12px 'Inter';letter-spacing:.04em;color:var(--muted);padding:8px 8px;border-radius:99px;transition:color .25s,background .25s}
 .navlinks a:hover,.navlinks button:hover{color:var(--cream)}
-.navlinks a.active,.navlinks button.active{color:var(--cream);font-weight:700;box-shadow:inset 0 -2px 0 var(--lime)}
+.navlinks a.active,.navlinks button.active{color:var(--cream)}
+.nav-ind{position:absolute;left:0;bottom:3px;height:2px;width:0;border-radius:2px;background:var(--lime);opacity:0;pointer-events:none;transition:transform .4s var(--ease),width .4s var(--ease),opacity .25s}
+.nav-ind.on{opacity:1}
 .clock-pill{flex:none;font:600 11.5px 'Inter';letter-spacing:.04em;border:1px solid var(--line);border-radius:99px;padding:8px 10px;white-space:nowrap;background:var(--ink2)}
 @media(max-width:1280px){.clock-pill .cdate{display:none}}
 .clock-pill b{color:var(--lime);font-weight:700}
@@ -152,6 +188,11 @@ h1,h2,h3,.disp{font-family:'Archivo',sans-serif}
 .detail.show .detail-top{animation:enterRoom .6s var(--ease)}
 @keyframes enterRoom{from{opacity:0;transform:scale(1.12) translateY(16px)}to{opacity:1;transform:none}}
 .detail.show .big-door .leaf{animation:leafOpen .85s var(--ease) .08s both}
+.detail.show.leaving .detail-top,.detail.show.leaving .deck-wrap{animation:leaveRoom .42s var(--ease) forwards}
+@keyframes leaveRoom{from{opacity:1;transform:none}to{opacity:0;transform:scale(1.1) translateY(16px)}}
+.detail.show.leaving .big-door .leaf{animation:leafClose .42s var(--ease) both}
+@keyframes leafClose{from{transform:perspective(1000px) rotateY(-62deg)}to{transform:perspective(1000px) rotateY(0deg)}}
+.door-row.no-tr,.door-row.no-tr .door,.door.no-tr .leaf{transition:none !important}
 @keyframes leafOpen{from{transform:perspective(1000px) rotateY(0deg)}to{transform:perspective(1000px) rotateY(-62deg)}}
 .detail-top{display:grid;grid-template-columns:300px 1fr;gap:44px;align-items:start}
 .big-door{position:relative;height:400px;border-radius:200px 200px 14px 14px;overflow:hidden;background:#101010;box-shadow:inset 0 0 0 10px rgba(0,0,0,.35),0 24px 44px rgba(0,0,0,.45);border:1px solid rgba(0,0,0,.4)}
@@ -254,7 +295,7 @@ h1,h2,h3,.disp{font-family:'Archivo',sans-serif}
   .clock-pill .cdate{display:none}
   .topnav-in{gap:14px}
   .topnav-in{flex-wrap:wrap;gap:8px 14px;padding:10px 16px}
-  .navlinks{order:3;flex:1 1 100%;flex-wrap:nowrap;overflow-x:auto;padding:2px 0 4px;-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}
+  .navlinks{order:3;flex:1 1 100%;flex-wrap:nowrap;overflow-x:auto;padding:2px 36px 6px 0;-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}
   .clock-pill{padding:6px 10px;font-size:11px}
   .clock-pill{margin-left:auto}
   .pcard{padding:24px 22px 20px;height:510px}
@@ -269,7 +310,8 @@ h1,h2,h3,.disp{font-family:'Archivo',sans-serif}
   .door .leaf{transition:none}
   .door{transition:none}
   .door-row{transition:none}
-  .detail.show .detail-top,.detail.show .big-door .leaf,.door-row.row-in{animation:none}
+  .detail.show .detail-top,.detail.show .big-door .leaf,.door-row.row-in,.detail.show.leaving .detail-top,.detail.show.leaving .deck-wrap,.detail.show.leaving .big-door .leaf{animation:none}
+  .nav-ind{transition:none}
   .swap-in,.tl-item.now::before,.theme-hang.pulled{animation:none}
   html.theming *,html.theming *::before,html.theming *::after{transition:none !important}
   .pcard{transition:none}
@@ -291,6 +333,7 @@ h1,h2,h3,.disp{font-family:'Archivo',sans-serif}
       <button type="button" data-door-link="web" data-nav="doors">Web &amp; Games</button>
       <a href="#contact" data-nav="contact">Contact</a>
       <a href="#story" data-nav="story">My Story</a>
+      <span class="nav-ind" id="navInd" aria-hidden="true"></span>
     </nav>
     <span class="clock-pill" id="clockPill" aria-label="Local time in Pakistan"><span class="live-dot" aria-hidden="true"></span><b>Local time:</b> <span id="clockTime">--:--</span><span class="cdate"> &bull; <span id="clockDate">--</span></span></span>
   </div>
@@ -653,8 +696,15 @@ h1,h2,h3,.disp{font-family:'Archivo',sans-serif}
     if (e.key === "ArrowRight") { e.preventDefault(); stepDeck(1); }
   });
 
+  var doorsSec = document.getElementById("doors"), animating = false;
+  function jumpToDoors(smooth){
+    var top = doorsSec.getBoundingClientRect().top + window.pageYOffset - 84;
+    window.scrollTo({ top: Math.max(0, top), behavior: smooth ? "smooth" : "instant" });
+  }
   function openDoor(key, btn){
+    if (animating) return;
     var d = DOORS[key];
+    var wasOpen = detail.classList.contains("show");
     currentDoor = key;
     function show(){
       document.getElementById("detailKicker").textContent = d.kicker;
@@ -665,37 +715,75 @@ h1,h2,h3,.disp{font-family:'Archivo',sans-serif}
       document.getElementById("bigDoorText").innerHTML = d.name.replace(" ", "<br>");
       document.getElementById("bigDoorLeaf").style.backgroundColor = DOOR_COLORS[key];
       renderDeck(key);
-      if (window.__markNav) window.__markNav();
       doorRow.style.display = "none";
+      detail.classList.remove("show"); void detail.offsetWidth;
       detail.classList.add("show");
+      if (window.__markNav) window.__markNav();
       document.getElementById("detailTitle").focus({ preventScroll: true });
-      document.getElementById("doors").scrollIntoView({ behavior: RM ? "auto" : "smooth", block: "start" });
+      jumpToDoors(!RM);
     }
-    if (btn && !RM) {
-      // Video-like entry: the door swings wide while the whole row zooms
-      // toward it, as if the camera pushes through the doorway.
+    if (btn && !RM && !wasOpen) {
+      // Entry: the door swings wide while the whole row zooms toward it,
+      // as if the camera pushes through the doorway.
+      animating = true;
       btn.classList.add("swinging");
       var rect = btn.getBoundingClientRect(), rowRect = doorRow.getBoundingClientRect();
       doorRow.style.transformOrigin = ((rect.left + rect.width / 2 - rowRect.left) / rowRect.width * 100).toFixed(1) + "% " + ((rect.top + rect.height / 2 - rowRect.top) / rowRect.height * 100).toFixed(1) + "%";
       doorRow.classList.add("zooming");
-      document.getElementById("doors").classList.add("zooming");
+      doorsSec.classList.add("zooming");
       setTimeout(function(){
         btn.classList.remove("swinging");
         doorRow.classList.remove("zooming");
-        document.getElementById("doors").classList.remove("zooming");
+        doorsSec.classList.remove("zooming");
         doorRow.style.transformOrigin = "";
+        animating = false;
         show();
       }, 640);
     } else { show(); }
   }
   function closeDoors(){
-    detail.classList.remove("show");
-    doorRow.style.display = "";
-    doorRow.classList.add("row-in");
-    setTimeout(function(){ doorRow.classList.remove("row-in"); }, 520);
-    currentDoor = null;
-    if (window.__markNav) window.__markNav();
-    document.getElementById("doors").scrollIntoView({ behavior: RM ? "auto" : "smooth", block: "start" });
+    if (animating || !detail.classList.contains("show")) return;
+    var key = currentDoor;
+    var btn = key ? document.querySelector('[data-door="' + key + '"]') : null;
+    function finish(){
+      detail.classList.remove("show", "leaving");
+      doorRow.style.display = "";
+      currentDoor = null;
+      if (window.__markNav) window.__markNav();
+    }
+    if (RM || !btn) {
+      finish();
+      jumpToDoors(false);
+      return;
+    }
+    animating = true;
+    // Exit, mirroring the entry: the room fades back and the big door closes...
+    detail.classList.add("leaving");
+    setTimeout(function(){
+      finish();
+      jumpToDoors(false);
+      // ...then the camera pulls back out of the doorway: the row starts
+      // zoomed-in on that door (door wide open) and eases back to normal
+      // while the door swings shut.
+      doorRow.classList.add("no-tr"); btn.classList.add("no-tr");
+      btn.classList.add("swinging");
+      var rect = btn.getBoundingClientRect(), rowRect = doorRow.getBoundingClientRect();
+      doorRow.style.transformOrigin = ((rect.left + rect.width / 2 - rowRect.left) / rowRect.width * 100).toFixed(1) + "% " + ((rect.top + rect.height / 2 - rowRect.top) / rowRect.height * 100).toFixed(1) + "%";
+      doorRow.classList.add("zooming");
+      doorsSec.classList.add("zooming");
+      void doorRow.offsetWidth;
+      doorRow.classList.remove("no-tr"); btn.classList.remove("no-tr");
+      requestAnimationFrame(function(){
+        doorRow.classList.remove("zooming");
+        doorsSec.classList.remove("zooming");
+        setTimeout(function(){ btn.classList.remove("swinging"); }, 90);
+        setTimeout(function(){
+          doorRow.style.transformOrigin = "";
+          animating = false;
+          btn.focus({ preventScroll: true });
+        }, 720);
+      });
+    }, 420);
   }
   Array.prototype.forEach.call(document.querySelectorAll("[data-door]"), function(btn){
     btn.addEventListener("click", function(){ openDoor(btn.getAttribute("data-door"), btn); });
@@ -775,28 +863,70 @@ h1,h2,h3,.disp{font-family:'Archivo',sans-serif}
     if (RM) { el.classList.add("in"); } else { io.observe(el); }
   });
 
-  /* ---------- active nav link ---------- */
-  var navEls = Array.prototype.slice.call(document.querySelectorAll("[data-nav]"));
-  var currentSec = "home";
+  /* ---------- active nav link (sliding lime underline) ---------- */
+  var navBar = document.querySelector(".navlinks"),
+      navInd = document.getElementById("navInd"),
+      navEls = Array.prototype.slice.call(document.querySelectorAll("[data-nav]")),
+      doorLinks = navEls.filter(function(el){ return el.hasAttribute("data-door-link"); });
+  var currentSec = "home", navLockUntil = 0, lastTarget = null;
   function markNav(){
+    var targets;
+    if (currentSec === "doors") {
+      var one = doorLinks.filter(function(el){ return el.getAttribute("data-door-link") === currentDoor; });
+      // A door is open: underline that category. No door open yet: the line
+      // spans all four category items (you are in the projects area).
+      targets = one.length ? one : doorLinks;
+    } else {
+      targets = navEls.filter(function(el){ return el.getAttribute("data-nav") === currentSec; });
+    }
     navEls.forEach(function(el){
-      var on = el.getAttribute("data-nav") === currentSec;
-      if (on && currentSec === "doors") on = el.getAttribute("data-door-link") === currentDoor;
+      var on = targets.length === 1 && targets[0] === el;
       el.classList.toggle("active", on);
+      if (on) el.setAttribute("aria-current", "true"); else el.removeAttribute("aria-current");
     });
+    if (!targets.length) { navInd.classList.remove("on"); return; }
+    var first = targets[0], last = targets[targets.length - 1];
+    var left = first.offsetLeft + 8, right = last.offsetLeft + last.offsetWidth - 8;
+    navInd.style.width = Math.max(0, right - left) + "px";
+    navInd.style.transform = "translateX(" + left + "px)";
+    navInd.classList.add("on");
+    // On the phone the menu scrolls sideways: keep the underlined item visible.
+    var key = targets.map(function(t){ return t.textContent; }).join("|");
+    if (key !== lastTarget && navBar.scrollWidth > navBar.clientWidth + 2) {
+      var mid = (left + right) / 2;
+      navBar.scrollTo({ left: Math.max(0, mid - navBar.clientWidth / 2), behavior: RM ? "auto" : "smooth" });
+    }
+    lastTarget = key;
   }
   window.__markNav = markNav;
-  var secIO = new IntersectionObserver(function(entries){
-    entries.forEach(function(en){
-      if (!en.isIntersecting) return;
-      currentSec = en.target.id;
+  var SECS = ["home", "doors", "story", "contact"];
+  function spy(){
+    if (Date.now() < navLockUntil) return;
+    var line = window.innerHeight * 0.35, sec = "home";
+    SECS.forEach(function(id){
+      var el = document.getElementById(id);
+      if (el && el.getBoundingClientRect().top <= line) sec = id;
+    });
+    var doc = document.documentElement;
+    if (window.pageYOffset + window.innerHeight >= doc.scrollHeight - 4) sec = "contact";
+    if (sec !== currentSec) { currentSec = sec; markNav(); }
+  }
+  var spyQueued = false;
+  window.addEventListener("scroll", function(){
+    if (spyQueued) return; spyQueued = true;
+    requestAnimationFrame(function(){ spyQueued = false; spy(); });
+  }, { passive: true });
+  window.addEventListener("resize", function(){ lastTarget = null; markNav(); spy(); });
+  navEls.forEach(function(el){
+    el.addEventListener("click", function(){
+      currentSec = el.getAttribute("data-nav");
+      navLockUntil = Date.now() + 1100;   // let the smooth scroll finish before the spy takes over
+      setTimeout(function(){ navLockUntil = 0; spy(); }, 1150);
       markNav();
     });
-  }, { rootMargin: "-40% 0px -55% 0px" });
-  ["home","doors","story","contact"].forEach(function(id){
-    var s = document.getElementById(id);
-    if (s) secIO.observe(s);
   });
+  spy(); markNav();
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(function(){ lastTarget = null; markNav(); });
 
   /* ---------- hanging theme toggle (light / dark, like the reel) ---------- */
   var hangBtn = document.getElementById("themeHang"),
